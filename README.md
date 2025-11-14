@@ -15,6 +15,7 @@ This project demonstrates a **Spring Boot WebFlux REST API** capable of handling
 ---
 
 ## 📁 Project Structure
+```
 .
 ├── pom.xml
 ├── README.md
@@ -25,8 +26,7 @@ This project demonstrates a **Spring Boot WebFlux REST API** capable of handling
 │   └── loadTest
 │       └── load-10k.js
 └── target/
----
-
+```
 ## ⚙️ Prerequisites
 
 Before running locally, make sure you have the following installed:
